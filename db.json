@@ -18518,7 +18518,9 @@
       "flags": [],
       "event_id": "event_20270206_1600_06f1826ff7e2",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1125": {
       "title": "Slovenski kulturni praznik: brezplačno vodstvo po razstavi madžarskih klasikov fotografije",
@@ -18533,7 +18535,9 @@
       "flags": [],
       "event_id": "event_20270208_1630_8f27f094ce88",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1126": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -19790,7 +19794,9 @@
       "flags": [],
       "event_id": "event_20270222_1000_5678ac628554",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1199": {
       "title": "Grajski praznični sejem",
@@ -19822,7 +19828,9 @@
       "flags": [],
       "event_id": "event_20270212_1700_602d62d88664",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1201": {
       "title": "Kurentovanje: Sobotna karnevalska promenada",
@@ -19840,7 +19848,9 @@
       ],
       "event_id": "event_20270206_1100_989266226e6a",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1202": {
       "title": "Kurentovanje: Otroški pustni ples",
@@ -19858,7 +19868,9 @@
       ],
       "event_id": "event_20270206_1500_17b1977281b5",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1203": {
       "title": "Kurentovanje: Mednarodna etnografska in karnevalska povorka",
@@ -19876,7 +19888,9 @@
       ],
       "event_id": "event_20270207_1200_f528681f66a1",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1204": {
       "title": "Kurentovanje: Pustni torek",
@@ -19894,7 +19908,9 @@
       ],
       "event_id": "event_20270209_1200_f09b86463ce8",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:17:49Z"
     },
     "1205": {
       "title": "Festival Perkmandlc: Miklavževanje",
@@ -34198,6 +34214,70 @@
       "before_at": "2026-10-02T12:25:01Z",
       "after": "rejected",
       "at": "2026-12-03T10:16:03Z"
+    },
+    "998": {
+      "event_id": "event_20270206_1100_989266226e6a",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "999": {
+      "event_id": "event_20270206_1500_17b1977281b5",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1000": {
+      "event_id": "event_20270206_1600_06f1826ff7e2",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1001": {
+      "event_id": "event_20270207_1200_f528681f66a1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1002": {
+      "event_id": "event_20270208_1630_8f27f094ce88",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1003": {
+      "event_id": "event_20270209_1200_f09b86463ce8",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1004": {
+      "event_id": "event_20270212_1700_602d62d88664",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:17:49Z"
+    },
+    "1005": {
+      "event_id": "event_20270222_1000_5678ac628554",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:17:49Z"
     }
   }
 }
