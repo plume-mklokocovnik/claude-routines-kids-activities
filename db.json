@@ -3469,8 +3469,8 @@
       "event_id": "event_20261205_0000_e1c9864b461c",
       "status": "active",
       "first_seen": "2026-10-08T09:06:20+02:00",
-      "decision": "interested",
-      "decided_at": "2026-10-11T11:21:33Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T09:01:48Z"
     },
     "246": {
       "title": "Lutkovna predstava z obiskom Miklavža: Grdi raček",
@@ -13416,8 +13416,8 @@
       "event_id": "event_20261205_1900_d37970cd6e64",
       "status": "active",
       "first_seen": "2026-11-05T14:23:25+01:00",
-      "decision": "interested",
-      "decided_at": "2026-11-05T20:44:16Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T09:01:48Z"
     },
     "834": {
       "title": "13. Noč parkeljnov v Goričanah, mimohod parkeljnov",
@@ -32191,6 +32191,22 @@
       "before_at": null,
       "after": "rejected",
       "at": "2026-11-26T07:59:25Z"
+    },
+    "886": {
+      "event_id": "event_20261205_0000_e1c9864b461c",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-10-11T11:21:33Z",
+      "after": "rejected",
+      "at": "2026-12-03T09:01:48Z"
+    },
+    "887": {
+      "event_id": "event_20261205_1900_d37970cd6e64",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-11-05T20:44:16Z",
+      "after": "rejected",
+      "at": "2026-12-03T09:01:48Z"
     }
   }
 }
