@@ -400,8 +400,8 @@
       "flags": [],
       "status": "active",
       "first_seen": "2026-09-21T14:35:28Z",
-      "decision": "interested",
-      "decided_at": "2026-10-02T12:25:01Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "54": {
       "event_id": "siti_20261205_1100",
@@ -5389,8 +5389,8 @@
       "event_id": "event_20261203_1000_d7294385e993",
       "status": "expired",
       "first_seen": "2026-10-15T09:05:20+02:00",
-      "decision": "interested",
-      "decided_at": "2026-11-05T20:44:16Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "355": {
       "title": "Doživljajska jesen za otroke v Cityparku: Halloween",
@@ -16188,8 +16188,8 @@
       "event_id": "event_20261203_1000_03382e5b81c4",
       "status": "expired",
       "first_seen": "2026-11-26T08:07:30+01:00",
-      "decision": "interested",
-      "decided_at": "2026-11-26T07:59:25Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "994": {
       "title": "Lepa črka vedno lepo mesto najde: delavnica kaligrafije za otroke in družine (Ta veseli dan kulture)",
@@ -17978,7 +17978,9 @@
       "flags": [],
       "event_id": "event_20261216_1800_2b4543ffcf03",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1094": {
       "title": "Silvestrovanje za otroke in odštevanje (Alenka Kolman, maskote Happy Smile, mini Planica)",
@@ -17996,7 +17998,9 @@
       ],
       "event_id": "event_20261227_1000_7e5f1d252cad",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1095": {
       "title": "Kako je Mravljica postala Huda (Romana Krajnčan)",
@@ -18015,7 +18019,9 @@
       ],
       "event_id": "event_20261215_0000_98da87f64c3b",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1096": {
       "title": "Ta veseli dan kulture 2026: Slovenski etnografski muzej, prost vstop",
@@ -18047,7 +18053,9 @@
       "is_free": true,
       "event_id": "event_20261203_1700_1b429bea88cc",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1098": {
       "title": "Ta veseli dan kulture: Škrat Gal in škratica Gala, vodeni ogled za otroke in družine, Narodna galerija",
@@ -18062,7 +18070,9 @@
       "flags": [],
       "event_id": "event_20261203_1630_6d19ebdf0e5b",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1099": {
       "title": "Ta veseli dan kulture 2026 v Vili Zlatica, prost vstop in vodeni ogledi",
@@ -18079,7 +18089,9 @@
       "is_free": true,
       "event_id": "event_20261203_1500_2f9b70a9fbb0",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1100": {
       "title": "Plesna pravljica Zajček Tobi in njegov korenček s pozdravom dedka Mraza",
@@ -18094,7 +18106,9 @@
       "flags": [],
       "event_id": "event_20261204_1700_54fbbcb5116d",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1101": {
       "title": "Miklavžev prihod 2026",
@@ -18109,7 +18123,9 @@
       "flags": [],
       "event_id": "event_20261205_1500_2bff29192a8d",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1102": {
       "title": "Novoletna predstava \"Led, ki nas je povezal\" in obisk dedka Mraza",
@@ -18126,7 +18142,9 @@
       ],
       "event_id": "event_20261209_0000_4e44bdb37e5c",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1103": {
       "title": "Praznična ustvarjalnica",
@@ -18141,7 +18159,9 @@
       "flags": [],
       "event_id": "event_20261208_1700_21eccb45fab0",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1104": {
       "title": "Praznični venčki",
@@ -18156,7 +18176,9 @@
       "flags": [],
       "event_id": "event_20261207_1730_90763df775cb",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1105": {
       "title": "Okraski za jelko – Ružica Babič",
@@ -18171,7 +18193,9 @@
       "flags": [],
       "event_id": "event_20261209_1700_d59182fca09e",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1106": {
       "title": "Okraski za novoletno jelko – Ružica Babič",
@@ -18186,7 +18210,9 @@
       "flags": [],
       "event_id": "event_20261214_1600_0c127a387803",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1107": {
       "title": "3D pisalo: Praznični okraski izpod naših rok – Rudi Majerle",
@@ -18201,7 +18227,9 @@
       "flags": [],
       "event_id": "event_20261215_1000_93c879503b61",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1108": {
       "title": "Praznično drevo malo drugače",
@@ -18216,7 +18244,9 @@
       "flags": [],
       "event_id": "event_20261217_1700_90d426087b30",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1109": {
       "title": "Izdelajmo keramični cvet  – Majda Oblak",
@@ -18231,7 +18261,9 @@
       "flags": [],
       "event_id": "event_20261221_1600_cbc73f5d406a",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1110": {
       "title": "Ustvarjalna delavnica za otroke, mladino in družine",
@@ -18246,7 +18278,9 @@
       "flags": [],
       "event_id": "event_20261204_1700_ee71996fc7b7",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1111": {
       "title": "Animateka 2026: Železni fant, 11+",
@@ -18263,7 +18297,9 @@
       ],
       "event_id": "event_20261205_1700_5773fdf49dab",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1112": {
       "title": "ZOO Ljubljana pod okriljem noči (nočno vodenje)",
@@ -18280,7 +18316,9 @@
       ],
       "event_id": "event_20261211_1800_401f1b853790",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1113": {
       "title": "Škrt škrt kra čof!",
@@ -18295,7 +18333,9 @@
       "flags": [],
       "event_id": "event_20261204_1000_d3cbc7fdbf8c",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1114": {
       "title": "Mišek Julijan",
@@ -18310,7 +18350,9 @@
       "flags": [],
       "event_id": "event_20261213_1100_62e29c28e6de",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1115": {
       "title": "Medved in mali",
@@ -18325,7 +18367,9 @@
       "flags": [],
       "event_id": "event_20261213_1200_052ca9232905",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1116": {
       "title": "Mišek Julijan",
@@ -18340,7 +18384,9 @@
       "flags": [],
       "event_id": "event_20261215_1800_fede022c15b1",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1117": {
       "title": "Palčica",
@@ -18355,7 +18401,9 @@
       "flags": [],
       "event_id": "event_20261218_1730_20efdea47c36",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1118": {
       "title": "Štiri črne mravljice",
@@ -18370,7 +18418,9 @@
       "flags": [],
       "event_id": "event_20261219_1700_dece5cc46f21",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1119": {
       "title": "Palčica",
@@ -18385,7 +18435,9 @@
       "flags": [],
       "event_id": "event_20261220_1730_f6d9cc6825b5",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1120": {
       "title": "Štiri črne mravljice",
@@ -18400,7 +18452,9 @@
       "flags": [],
       "event_id": "event_20261220_1800_8290ed3456d9",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1121": {
       "title": "Palčica",
@@ -18415,7 +18469,9 @@
       "flags": [],
       "event_id": "event_20261222_1800_190720231b22",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1122": {
       "title": "Ta veseli dan kulture: Galerija Vžigalica, razstava SNR",
@@ -18445,7 +18501,9 @@
       "flags": [],
       "event_id": "event_20270123_1000_8ca609f28fe0",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "interested",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1124": {
       "title": "Zimsko vodstvo za družine po Plečnikovi hiši",
@@ -18490,7 +18548,9 @@
       "flags": [],
       "event_id": "event_20261211_1700_b9f6a9688f31",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1127": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -18505,7 +18565,9 @@
       "flags": [],
       "event_id": "event_20261212_1700_7a7584acb1b6",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1128": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -18520,7 +18582,9 @@
       "flags": [],
       "event_id": "event_20261213_1700_ffb58be41ab1",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1129": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -18535,7 +18599,9 @@
       "flags": [],
       "event_id": "event_20261218_1700_921bfba5836e",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1130": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -18550,7 +18616,9 @@
       "flags": [],
       "event_id": "event_20261219_1700_27ae15b16745",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1131": {
       "title": "Čarobni gozd: ustvarjalne delavnice in pravljična predstava",
@@ -18565,7 +18633,9 @@
       "flags": [],
       "event_id": "event_20261220_1700_a06aae6fdb74",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1132": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18580,7 +18650,9 @@
       "flags": [],
       "event_id": "event_20261207_1700_94ad7d2fb675",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1133": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18595,7 +18667,9 @@
       "flags": [],
       "event_id": "event_20261208_1700_f0803fa101f7",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1134": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18610,7 +18684,9 @@
       "flags": [],
       "event_id": "event_20261209_1700_8bd53d6af0a4",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1135": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18625,7 +18701,9 @@
       "flags": [],
       "event_id": "event_20261210_1700_e7d8813c18da",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1136": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18640,7 +18718,9 @@
       "flags": [],
       "event_id": "event_20261214_1700_9b8235eb271a",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1137": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18655,7 +18735,9 @@
       "flags": [],
       "event_id": "event_20261215_1700_8c188d3695c0",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1138": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18670,7 +18752,9 @@
       "flags": [],
       "event_id": "event_20261216_1700_c50bce78c5d1",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1139": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18685,7 +18769,9 @@
       "flags": [],
       "event_id": "event_20261217_1700_849a90f13480",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1140": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18700,7 +18786,9 @@
       "flags": [],
       "event_id": "event_20261221_1700_ae7659580bf8",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1141": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18715,7 +18803,9 @@
       "flags": [],
       "event_id": "event_20261222_1700_5a378bbf9c2e",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1142": {
       "title": "Čarobni gozd: ustvarjalne delavnice",
@@ -18730,7 +18820,9 @@
       "flags": [],
       "event_id": "event_20261223_1700_7ea680db4f51",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1143": {
       "title": "Koča dedka Mraza in babice Zime: obisk babice Zime",
@@ -18745,7 +18837,9 @@
       "flags": [],
       "event_id": "event_20261219_1000_0c70cc60f11d",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1144": {
       "title": "Koča dedka Mraza v parku Zvezda: dedek Mraz osebno",
@@ -18760,7 +18854,9 @@
       "flags": [],
       "event_id": "event_20261227_1030_c6f79dec33c3",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1145": {
       "title": "Koča dedka Mraza v parku Zvezda: dedek Mraz osebno",
@@ -18775,7 +18871,9 @@
       "flags": [],
       "event_id": "event_20261228_1530_b242ac91931d",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1146": {
       "title": "Koča dedka Mraza v parku Zvezda: dedek Mraz osebno",
@@ -18790,7 +18888,9 @@
       "flags": [],
       "event_id": "event_20261229_1530_99acdc5d6055",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1147": {
       "title": "Koča dedka Mraza v parku Zvezda: dedek Mraz osebno",
@@ -18805,7 +18905,9 @@
       "flags": [],
       "event_id": "event_20261230_1530_2683dba16ac4",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1148": {
       "title": "Vožnja z Miklavževim muzejskim vlakom (Ljubljana–Kranj)",
@@ -18822,7 +18924,9 @@
       ],
       "event_id": "event_20261206_0000_837394a0c8a2",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1149": {
       "title": "Vožnja z Božičkovim muzejskim vlakom (Litija–Ljubljana, Ljubljana–Kamnik)",
@@ -18839,7 +18943,9 @@
       ],
       "event_id": "event_20261220_0000_f919381bf668",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1150": {
       "title": "Grinč in Božiček v Cityparku!",
@@ -18854,7 +18960,9 @@
       "flags": [],
       "event_id": "event_20261218_1730_75f58fe212dd",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1151": {
       "title": "Grinčeva praznična vasica Kdolsko v Cityparku",
@@ -18871,7 +18979,9 @@
       ],
       "event_id": "event_20261211_0000_e0f82c1ba1d5",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1152": {
       "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
@@ -18886,7 +18996,9 @@
       "flags": [],
       "event_id": "event_20270205_1800_688653d856cd",
       "status": "active",
-      "first_seen": "2026-12-03T08:07:26+01:00"
+      "first_seen": "2026-12-03T08:07:26+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1153": {
       "title": "Glasbeni program na Pogačarjevem trgu: Polkaholiki",
@@ -18901,7 +19013,9 @@
       "flags": [],
       "event_id": "event_20261204_1930_e116187979a9",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1154": {
       "title": "Glasbeni program na Pogačarjevem trgu: Smash",
@@ -18916,7 +19030,9 @@
       "flags": [],
       "event_id": "event_20261205_1930_d878c30cfb4b",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1155": {
       "title": "Glasbeni program na Pogačarjevem trgu: Kampanel",
@@ -18931,7 +19047,9 @@
       "flags": [],
       "event_id": "event_20261211_1930_025fa29a5dea",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1156": {
       "title": "Glasbeni program na Pogačarjevem trgu: Mladi Gamsi",
@@ -18946,7 +19064,9 @@
       "flags": [],
       "event_id": "event_20261212_1930_b5357a79743b",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1157": {
       "title": "Glasbeni program na Pogačarjevem trgu: Burjana",
@@ -18961,7 +19081,9 @@
       "flags": [],
       "event_id": "event_20261218_1930_d50f1fd2a090",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1158": {
       "title": "Glasbeni program na Pogačarjevem trgu: Calypso",
@@ -18976,7 +19098,9 @@
       "flags": [],
       "event_id": "event_20261219_1930_b9025c9e0df9",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1159": {
       "title": "Glasbeni program na Pogačarjevem trgu: Tamasutra",
@@ -18991,7 +19115,9 @@
       "flags": [],
       "event_id": "event_20261221_1930_0d4e572bcc64",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1160": {
       "title": "Glasbeni program na Pogačarjevem trgu: Gašper Rifelj & Mr. Jack Band",
@@ -19006,7 +19132,9 @@
       "flags": [],
       "event_id": "event_20261222_1930_03d39d420530",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1161": {
       "title": "Glasbeni program na Pogačarjevem trgu: Dejan Dogaja",
@@ -19021,7 +19149,9 @@
       "flags": [],
       "event_id": "event_20261226_1930_65224924ee71",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "interested",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1162": {
       "title": "Glasbeni program na Pogačarjevem trgu: Yu Nostalgika",
@@ -19036,7 +19166,9 @@
       "flags": [],
       "event_id": "event_20261227_1930_b3be6df946b6",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "interested",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1163": {
       "title": "Glasbeni program na Pogačarjevem trgu: Ines Erbus",
@@ -19051,7 +19183,9 @@
       "flags": [],
       "event_id": "event_20261228_1930_d050bc21f40f",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1164": {
       "title": "Glasbeni program na Pogačarjevem trgu: Čuki",
@@ -19066,7 +19200,9 @@
       "flags": [],
       "event_id": "event_20261229_1930_6b13dec6bb85",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "interested",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1165": {
       "title": "Glasbeni program na Pogačarjevem trgu: Zvita feltna",
@@ -19081,7 +19217,9 @@
       "flags": [],
       "event_id": "event_20261230_1930_a59dd2b9b4a9",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1166": {
       "title": "Glasbeni program na Novem trgu: Ljubljanski osnovnošolci",
@@ -19096,7 +19234,9 @@
       "flags": [],
       "event_id": "event_20261214_1800_319eb6e49a03",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1167": {
       "title": "Glasbeni program na Novem trgu: Koncert zmagovalcev natečaja Mladih zmajev: HIT betona",
@@ -19111,7 +19251,9 @@
       "flags": [],
       "event_id": "event_20261214_2000_2de494275fea",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1168": {
       "title": "Glasbeni program na Novem trgu: Plateau",
@@ -19126,7 +19268,9 @@
       "flags": [],
       "event_id": "event_20261215_1800_494605ae962d",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1169": {
       "title": "Glasbeni program na Novem trgu: Jana Šušteršič z bendom",
@@ -19141,7 +19285,9 @@
       "flags": [],
       "event_id": "event_20261216_1800_6b80ccd4b28b",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1170": {
       "title": "Glasbeni program na Novem trgu: HELP! – A Beatles Tribute",
@@ -19156,7 +19302,9 @@
       "flags": [],
       "event_id": "event_20261217_1800_55ac30439ad1",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1171": {
       "title": "Glasbeni program na Novem trgu: Saraphines",
@@ -19171,7 +19319,9 @@
       "flags": [],
       "event_id": "event_20261218_1800_2bd8372310df",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1172": {
       "title": "Glasbeni program na Novem trgu: Big Band Godbe Domžale z gostjo Patricijo Škof",
@@ -19186,7 +19336,9 @@
       "flags": [],
       "event_id": "event_20261219_1800_7142c04da47b",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1173": {
       "title": "Glasbeni program na Novem trgu: Masharik",
@@ -19201,7 +19353,9 @@
       "flags": [],
       "event_id": "event_20261220_1800_f4d1002c2503",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1174": {
       "title": "Glasbeni program na Novem trgu: Veronika Strnad z bendom",
@@ -19216,7 +19370,9 @@
       "flags": [],
       "event_id": "event_20261221_1800_8357d0b369ab",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1175": {
       "title": "Glasbeni program na Novem trgu: Katalena",
@@ -19231,7 +19387,9 @@
       "flags": [],
       "event_id": "event_20261222_1800_47ab83ab39cc",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1176": {
       "title": "Glasbeni program na Novem trgu: Žan Videc",
@@ -19246,7 +19404,9 @@
       "flags": [],
       "event_id": "event_20261223_1800_7d87cc14b025",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1177": {
       "title": "Glasbeni program na Novem trgu: Pepel in Kri",
@@ -19261,7 +19421,9 @@
       "flags": [],
       "event_id": "event_20261225_1800_39fb66abb33b",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1178": {
       "title": "Glasbeni program na Kongresnem trgu: Luka Basi, Tony Cetinski",
@@ -19276,7 +19438,9 @@
       "flags": [],
       "event_id": "event_20261226_1900_f35b396072e1",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1179": {
       "title": "Glasbeni program na Kongresnem trgu: MI2, Big Foot Mama",
@@ -19291,7 +19455,9 @@
       "flags": [],
       "event_id": "event_20261227_1900_9a05c9af4828",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "interested",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1180": {
       "title": "Glasbeni program na Kongresnem trgu: Flirrt, Fehtarji",
@@ -19306,7 +19472,9 @@
       "flags": [],
       "event_id": "event_20261228_1900_d351283b6e7f",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1181": {
       "title": "Glasbeni program na Kongresnem trgu: Tabu, Ivan Zak",
@@ -19321,7 +19489,9 @@
       "flags": [],
       "event_id": "event_20261229_1900_cbc3a887114e",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1182": {
       "title": "Glasbeni program na Kongresnem trgu: Bruno Rački, Petar Grašo",
@@ -19336,7 +19506,9 @@
       "flags": [],
       "event_id": "event_20261230_1900_c967ea58b286",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1183": {
       "title": "Glasbeni program na Kongresnem trgu: Queen Sensation",
@@ -19351,7 +19523,9 @@
       "flags": [],
       "event_id": "event_20270101_1900_f993a535e6f9",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1184": {
       "title": "Glasbeni program na Trgu francoske revolucije: Majmunska Posla, Delta Riff, DEMM, Alo!Stari",
@@ -19366,7 +19540,9 @@
       "flags": [],
       "event_id": "event_20261230_1900_7ba0fa366570",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1185": {
       "title": "Čarobni gozd: Bonton za male lumpe (lutkovna predstava)",
@@ -19381,7 +19557,9 @@
       "flags": [],
       "event_id": "event_20261211_1700_bbe3eb430853",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1186": {
       "title": "Čarobni gozd: Slika z jezika (glasbeno-likovno doživetje)",
@@ -19396,7 +19574,9 @@
       "flags": [],
       "event_id": "event_20261212_1700_80bcf4b857cd",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1187": {
       "title": "Čarobni gozd: Ješ, Jež? (glasbeno-gledališka predstava)",
@@ -19411,7 +19591,9 @@
       "flags": [],
       "event_id": "event_20261213_1700_a812b9cf57ad",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1188": {
       "title": "Čarobni gozd: Pravljica s Tejo: Orehova vejica",
@@ -19426,7 +19608,9 @@
       "flags": [],
       "event_id": "event_20261218_1700_ff686dd61f15",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1189": {
       "title": "Čarobni gozd: Rokavička (kamišibaj z glasbo)",
@@ -19441,7 +19625,9 @@
       "flags": [],
       "event_id": "event_20261219_1700_59ee70cf5b7f",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1190": {
       "title": "Čarobni gozd: Svetovno popotovanje (interaktivno glasbeno popotovanje)",
@@ -19456,7 +19642,9 @@
       "flags": [],
       "event_id": "event_20261220_1700_abdfa622a65f",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1191": {
       "title": "Čarobni gozd: Vsem ljudem nikoli ne ustrežeš (lutkovna predstava)",
@@ -19471,7 +19659,9 @@
       "flags": [],
       "event_id": "event_20261223_1700_6b880082ebfc",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "maybe",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1192": {
       "title": "Rogove praznične delavnice: Skupnostna kuhinja: Praznična miza Latinske Amerike",
@@ -19488,7 +19678,9 @@
       ],
       "event_id": "event_20261204_1630_2b9c798b3489",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1193": {
       "title": "Rogove praznične delavnice: Rogovi okusi sveta: kitajske jedi na pari",
@@ -19505,7 +19697,9 @@
       ],
       "event_id": "event_20261212_1400_51cbb7cd2e20",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1194": {
       "title": "Rogove praznične delavnice: Statement uhani",
@@ -19522,7 +19716,9 @@
       ],
       "event_id": "event_20261218_1700_7594f4fd3481",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1195": {
       "title": "Silvestrovanje na Mestnem trgu: Eva Boto & Band, gost Rok Piletič",
@@ -19539,7 +19735,9 @@
       ],
       "event_id": "event_20261231_0000_21c263ee00cf",
       "status": "active",
-      "first_seen": "2026-12-03T10:18:20+01:00"
+      "first_seen": "2026-12-03T10:18:20+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1196": {
       "title": "Skriti kotički, dan odprtih vrat v slovenski kulturi",
@@ -19556,7 +19754,9 @@
       ],
       "event_id": "event_20261203_1600_5ca76d9669b8",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1197": {
       "title": "Skozi tisočere zgodbe",
@@ -19573,7 +19773,9 @@
       ],
       "event_id": "event_20261216_1700_46fc618a02d8",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1198": {
       "title": "Zimske počitnice: Friderikove kulinarične delavnice",
@@ -19603,7 +19805,9 @@
       "flags": [],
       "event_id": "event_20261203_1100_2b6cbf682f18",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1200": {
       "title": "FEHTARJI: otroški koncert",
@@ -19707,7 +19911,9 @@
       ],
       "event_id": "event_20261205_1700_c35da6dcdf1a",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1206": {
       "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
@@ -19726,7 +19932,9 @@
       ],
       "event_id": "event_20261205_0000_3805f5bff85a",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1207": {
       "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
@@ -19745,7 +19953,9 @@
       ],
       "event_id": "event_20261206_0000_8fc7068be3eb",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1208": {
       "title": "Praznik svete Lucije v Luciji",
@@ -19764,7 +19974,9 @@
       ],
       "event_id": "event_20261212_0000_a2c5dcf7a1ef",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     },
     "1209": {
       "title": "Morje zimskih doživetij: praznični sejem v Piranu in otroški program",
@@ -19783,7 +19995,9 @@
       ],
       "event_id": "event_20261218_0000_c756e8b7e327",
       "status": "active",
-      "first_seen": "2026-12-03T10:23:56+01:00"
+      "first_seen": "2026-12-03T10:23:56+01:00",
+      "decision": "rejected",
+      "decided_at": "2026-12-03T10:16:03Z"
     }
   },
   "user_rules": {
@@ -33104,6 +33318,886 @@
       "before_at": "2026-11-05T20:44:16Z",
       "after": "rejected",
       "at": "2026-12-03T09:01:48Z"
+    },
+    "888": {
+      "event_id": "event_20261203_1000_03382e5b81c4",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-11-26T07:59:25Z",
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "889": {
+      "event_id": "event_20261203_1000_d7294385e993",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-11-05T20:44:16Z",
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "890": {
+      "event_id": "event_20261203_1100_2b6cbf682f18",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "891": {
+      "event_id": "event_20261203_1500_2f9b70a9fbb0",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "892": {
+      "event_id": "event_20261203_1600_5ca76d9669b8",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "893": {
+      "event_id": "event_20261203_1630_6d19ebdf0e5b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "894": {
+      "event_id": "event_20261203_1700_1b429bea88cc",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "895": {
+      "event_id": "event_20261204_1000_d3cbc7fdbf8c",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "896": {
+      "event_id": "event_20261204_1630_2b9c798b3489",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "897": {
+      "event_id": "event_20261204_1700_54fbbcb5116d",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "898": {
+      "event_id": "event_20261204_1700_ee71996fc7b7",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "899": {
+      "event_id": "event_20261204_1930_e116187979a9",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "900": {
+      "event_id": "event_20261205_0000_3805f5bff85a",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "901": {
+      "event_id": "event_20261205_1500_2bff29192a8d",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "902": {
+      "event_id": "event_20261205_1700_5773fdf49dab",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "903": {
+      "event_id": "event_20261205_1700_c35da6dcdf1a",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "904": {
+      "event_id": "event_20261205_1930_d878c30cfb4b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "905": {
+      "event_id": "event_20261206_0000_837394a0c8a2",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "906": {
+      "event_id": "event_20261206_0000_8fc7068be3eb",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "907": {
+      "event_id": "event_20261207_1700_94ad7d2fb675",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "908": {
+      "event_id": "event_20261207_1730_90763df775cb",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "909": {
+      "event_id": "event_20261208_1700_21eccb45fab0",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "910": {
+      "event_id": "event_20261208_1700_f0803fa101f7",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "911": {
+      "event_id": "event_20261209_0000_4e44bdb37e5c",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "912": {
+      "event_id": "event_20261209_1700_8bd53d6af0a4",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "913": {
+      "event_id": "event_20261209_1700_d59182fca09e",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "914": {
+      "event_id": "event_20261210_1700_e7d8813c18da",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "915": {
+      "event_id": "event_20261211_0000_e0f82c1ba1d5",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "916": {
+      "event_id": "event_20261211_1700_b9f6a9688f31",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "917": {
+      "event_id": "event_20261211_1700_bbe3eb430853",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "918": {
+      "event_id": "event_20261211_1800_401f1b853790",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "919": {
+      "event_id": "event_20261211_1930_025fa29a5dea",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "920": {
+      "event_id": "event_20261212_0000_a2c5dcf7a1ef",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "921": {
+      "event_id": "event_20261212_1400_51cbb7cd2e20",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "922": {
+      "event_id": "event_20261212_1700_7a7584acb1b6",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "923": {
+      "event_id": "event_20261212_1700_80bcf4b857cd",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "924": {
+      "event_id": "event_20261212_1930_b5357a79743b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "925": {
+      "event_id": "event_20261213_1100_62e29c28e6de",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "926": {
+      "event_id": "event_20261213_1200_052ca9232905",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "927": {
+      "event_id": "event_20261213_1700_a812b9cf57ad",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "928": {
+      "event_id": "event_20261213_1700_ffb58be41ab1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "929": {
+      "event_id": "event_20261214_1600_0c127a387803",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "930": {
+      "event_id": "event_20261214_1700_9b8235eb271a",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "931": {
+      "event_id": "event_20261214_1800_319eb6e49a03",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "932": {
+      "event_id": "event_20261214_2000_2de494275fea",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "933": {
+      "event_id": "event_20261215_0000_98da87f64c3b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "934": {
+      "event_id": "event_20261215_1000_93c879503b61",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "935": {
+      "event_id": "event_20261215_1700_8c188d3695c0",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "936": {
+      "event_id": "event_20261215_1800_494605ae962d",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "937": {
+      "event_id": "event_20261215_1800_fede022c15b1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "938": {
+      "event_id": "event_20261216_1700_46fc618a02d8",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "939": {
+      "event_id": "event_20261216_1700_c50bce78c5d1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "940": {
+      "event_id": "event_20261216_1800_2b4543ffcf03",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "941": {
+      "event_id": "event_20261216_1800_6b80ccd4b28b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "942": {
+      "event_id": "event_20261217_1700_849a90f13480",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "943": {
+      "event_id": "event_20261217_1700_90d426087b30",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "944": {
+      "event_id": "event_20261217_1800_55ac30439ad1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "945": {
+      "event_id": "event_20261218_0000_c756e8b7e327",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "946": {
+      "event_id": "event_20261218_1700_7594f4fd3481",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "947": {
+      "event_id": "event_20261218_1700_921bfba5836e",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "948": {
+      "event_id": "event_20261218_1700_ff686dd61f15",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "949": {
+      "event_id": "event_20261218_1730_20efdea47c36",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "950": {
+      "event_id": "event_20261218_1730_75f58fe212dd",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "951": {
+      "event_id": "event_20261218_1800_2bd8372310df",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "952": {
+      "event_id": "event_20261218_1930_d50f1fd2a090",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "953": {
+      "event_id": "event_20261219_1000_0c70cc60f11d",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "954": {
+      "event_id": "event_20261219_1700_27ae15b16745",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "955": {
+      "event_id": "event_20261219_1700_59ee70cf5b7f",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "956": {
+      "event_id": "event_20261219_1700_dece5cc46f21",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "957": {
+      "event_id": "event_20261219_1800_7142c04da47b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "958": {
+      "event_id": "event_20261219_1930_b9025c9e0df9",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "959": {
+      "event_id": "event_20261220_0000_f919381bf668",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "960": {
+      "event_id": "event_20261220_1700_a06aae6fdb74",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "961": {
+      "event_id": "event_20261220_1700_abdfa622a65f",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "962": {
+      "event_id": "event_20261220_1730_f6d9cc6825b5",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "963": {
+      "event_id": "event_20261220_1800_8290ed3456d9",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "964": {
+      "event_id": "event_20261220_1800_f4d1002c2503",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "965": {
+      "event_id": "event_20261221_1600_cbc73f5d406a",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "966": {
+      "event_id": "event_20261221_1700_ae7659580bf8",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "967": {
+      "event_id": "event_20261221_1800_8357d0b369ab",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "968": {
+      "event_id": "event_20261221_1930_0d4e572bcc64",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "969": {
+      "event_id": "event_20261222_1700_5a378bbf9c2e",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "970": {
+      "event_id": "event_20261222_1800_190720231b22",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "971": {
+      "event_id": "event_20261222_1800_47ab83ab39cc",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "972": {
+      "event_id": "event_20261222_1930_03d39d420530",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "973": {
+      "event_id": "event_20261223_1700_6b880082ebfc",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "974": {
+      "event_id": "event_20261223_1700_7ea680db4f51",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "975": {
+      "event_id": "event_20261223_1800_7d87cc14b025",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "976": {
+      "event_id": "event_20261225_1800_39fb66abb33b",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "977": {
+      "event_id": "event_20261226_1900_f35b396072e1",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "978": {
+      "event_id": "event_20261226_1930_65224924ee71",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "interested",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "979": {
+      "event_id": "event_20261227_1000_7e5f1d252cad",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "980": {
+      "event_id": "event_20261227_1030_c6f79dec33c3",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "981": {
+      "event_id": "event_20261227_1900_9a05c9af4828",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "interested",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "982": {
+      "event_id": "event_20261227_1930_b3be6df946b6",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "interested",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "983": {
+      "event_id": "event_20261228_1530_b242ac91931d",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "984": {
+      "event_id": "event_20261228_1900_d351283b6e7f",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "985": {
+      "event_id": "event_20261228_1930_d050bc21f40f",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "986": {
+      "event_id": "event_20261229_1530_99acdc5d6055",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "987": {
+      "event_id": "event_20261229_1900_cbc3a887114e",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "988": {
+      "event_id": "event_20261229_1930_6b13dec6bb85",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "interested",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "989": {
+      "event_id": "event_20261230_1530_2683dba16ac4",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "990": {
+      "event_id": "event_20261230_1900_7ba0fa366570",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "991": {
+      "event_id": "event_20261230_1900_c967ea58b286",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "992": {
+      "event_id": "event_20261230_1930_a59dd2b9b4a9",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "993": {
+      "event_id": "event_20261231_0000_21c263ee00cf",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "994": {
+      "event_id": "event_20270101_1900_f993a535e6f9",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "995": {
+      "event_id": "event_20270123_1000_8ca609f28fe0",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "interested",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "996": {
+      "event_id": "event_20270205_1800_688653d856cd",
+      "action": "set",
+      "before": null,
+      "before_at": null,
+      "after": "maybe",
+      "at": "2026-12-03T10:16:03Z"
+    },
+    "997": {
+      "event_id": "parkzvezda_20261203_1700",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-10-02T12:25:01Z",
+      "after": "rejected",
+      "at": "2026-12-03T10:16:03Z"
     }
   }
 }
