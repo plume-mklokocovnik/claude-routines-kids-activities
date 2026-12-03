@@ -12984,8 +12984,8 @@
       "event_id": "event_20261231_1600_8bd81f6380bd",
       "status": "active",
       "first_seen": "2026-11-05T13:05:33+01:00",
-      "decision": "interested",
-      "decided_at": "2026-11-05T20:44:16Z"
+      "decision": "maybe",
+      "decided_at": "2026-12-03T21:58:30Z"
     },
     "810": {
       "title": "Rogove praznične delavnice: Nakit iz žice in perlic",
@@ -13223,8 +13223,8 @@
       "event_id": "event_20261230_1700_5748a92770e3",
       "status": "active",
       "first_seen": "2026-11-05T13:40:31+01:00",
-      "decision": "interested",
-      "decided_at": "2026-11-05T20:44:16Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T21:58:30Z"
     },
     "823": {
       "title": "Ta veseli dan kulture v Cukrarni",
@@ -34278,6 +34278,22 @@
       "before_at": null,
       "after": "rejected",
       "at": "2026-12-03T10:17:49Z"
+    },
+    "1006": {
+      "event_id": "event_20261230_1700_5748a92770e3",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-11-05T20:44:16Z",
+      "after": "rejected",
+      "at": "2026-12-03T21:58:30Z"
+    },
+    "1007": {
+      "event_id": "event_20261231_1600_8bd81f6380bd",
+      "action": "set",
+      "before": "interested",
+      "before_at": "2026-11-05T20:44:16Z",
+      "after": "maybe",
+      "at": "2026-12-03T21:58:30Z"
     }
   }
 }
