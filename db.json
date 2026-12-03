@@ -1662,8 +1662,8 @@
       "event_id": "event_20261225_1330_070ca7d886da",
       "status": "active",
       "first_seen": "2026-09-28T15:10:49+02:00",
-      "decision": "maybe",
-      "decided_at": "2026-10-01T12:20:34Z"
+      "decision": "rejected",
+      "decided_at": "2026-12-03T22:05:30Z"
     },
     "145": {
       "title": "WILD KIDS – nastop skupine Čuki",
@@ -18107,8 +18107,8 @@
       "event_id": "event_20261204_1700_54fbbcb5116d",
       "status": "active",
       "first_seen": "2026-12-03T08:07:26+01:00",
-      "decision": "maybe",
-      "decided_at": "2026-12-03T10:16:03Z"
+      "decision": "interested",
+      "decided_at": "2026-12-03T22:05:30Z"
     },
     "1101": {
       "title": "Miklavžev prihod 2026",
@@ -34294,6 +34294,22 @@
       "before_at": "2026-11-05T20:44:16Z",
       "after": "maybe",
       "at": "2026-12-03T21:58:30Z"
+    },
+    "1008": {
+      "event_id": "event_20261204_1700_54fbbcb5116d",
+      "action": "set",
+      "before": "maybe",
+      "before_at": "2026-12-03T10:16:03Z",
+      "after": "interested",
+      "at": "2026-12-03T22:05:30Z"
+    },
+    "1009": {
+      "event_id": "event_20261225_1330_070ca7d886da",
+      "action": "set",
+      "before": "maybe",
+      "before_at": "2026-10-01T12:20:34Z",
+      "after": "rejected",
+      "at": "2026-12-03T22:05:30Z"
     }
   }
 }
