@@ -1,0 +1,2096 @@
+{
+  "schema_version": 1,
+  "input": {
+    "schema_version": 1,
+    "run_id": "20261203T092356Z_ed0371cc",
+    "started_at": "2026-12-03T10:23:56+01:00",
+    "base_sha256": "6fd7ba61d45d7129f6e181b4697952ddfafa03470ec44082093bf9d1aac717ef",
+    "candidates": [
+      {
+        "title": "Skriti kotički, dan odprtih vrat v slovenski kulturi",
+        "start_time": "2026-12-03T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, preddverje Velikega odra",
+        "city": "Ljubljana",
+        "category": "odprta_vrata",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Voden ogled gledališča. 60 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Čarovnik iz Oza",
+        "start_time": "2026-12-03T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Glasbena pravljica. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-04T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Zverjašček",
+        "start_time": "2026-12-04T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Zverjašček",
+        "start_time": "2026-12-05T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-06T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-06T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Bikec Ferdinand",
+        "start_time": "2026-12-08T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Bikec Ferdinand",
+        "start_time": "2026-12-09T16:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Bi se gnetli na tej metli?",
+        "start_time": "2026-12-09T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 50 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-12T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-12T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Medved in mali",
+        "start_time": "2026-12-12T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 2,
+        "is_free": null,
+        "price_text": "Lutkovna spletenka. 35 minut. Priporočeno 2+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Medo in Pujsi",
+        "start_time": "2026-12-13T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 45 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-13T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Medved in mali",
+        "start_time": "2026-12-13T12:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 2,
+        "is_free": null,
+        "price_text": "Lutkovna spletenka. 35 minut. Priporočeno 2+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-13T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Sovica Oka",
+        "start_time": "2026-12-14T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Marionetna predstava. 45 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-15T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Kdo je napravil Vidku srajčico",
+        "start_time": "2026-12-16T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Skozi tisočere zgodbe",
+        "start_time": "2026-12-16T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": 5,
+        "is_free": true,
+        "price_text": "Prost vstop. Branje igralk in igralcev Lutkovnega gledališča Ljubljana. 30 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-18T16:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Minizaver in Dino",
+        "start_time": "2026-12-18T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-18T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-19T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-19T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-19T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-19T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-20T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-20T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Minizaver in Dino",
+        "start_time": "2026-12-20T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-20T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-20T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Ostržek",
+        "start_time": "2026-12-21T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Lutkovno-cirkuška predstava. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-22T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Ostržek",
+        "start_time": "2026-12-23T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Lutkovno-cirkuška predstava. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-31T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": []
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-31T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ]
+      },
+      {
+        "title": "Delavnica UNICEF-ovih punčk iz cunj",
+        "start_time": "2026-12-07T17:30:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "30 €. Vodstvo in delavnica izdelovanja UNICEF-ovih punčk iz cunj. Grad ga uvršča med dogodke za otroke. Mojekarte navaja Zmajev brlog",
+        "url": "https://www.mojekarte.si/si/delavnica-unicef-ovih-punck-iz-cunj/vstopnice-1238076.html",
+        "flags": []
+      },
+      {
+        "title": "Zima potrebuje pomoč: pravljično vodstvo z delavnico in obiskom dedka Mraza",
+        "start_time": "2026-12-15T17:00:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "7 € (+1 € strošek obdelave). 17.00-18.30. Razprodano ob pregledu",
+        "url": "https://www.mojekarte.si/si/zima-potrebuje-pomoc/vstopnice-1238077.html",
+        "flags": []
+      },
+      {
+        "title": "Zimske počitnice: Friderikove kulinarične delavnice",
+        "start_time": "2027-02-22T10:00:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "22. do 26. 2. 2027, vsak dan 10.00-13.00. Cena ni objavljena na seznamu dogodkov",
+        "url": "https://www.ljubljanskigrad.si/sl/dogodki/",
+        "flags": []
+      },
+      {
+        "title": "Grajski praznični sejem",
+        "start_time": "2026-12-03T11:00:00+01:00",
+        "venue": "Grajsko dvorišče, Ljubljanski grad",
+        "city": "Ljubljana",
+        "category": "pop_up",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "27. 11. 2026 do 6. 1. 2027, vsak dan 11.00-18.00. Cena vstopa ni objavljena",
+        "url": "https://www.ljubljanskigrad.si/sl/dogodki/",
+        "flags": []
+      },
+      {
+        "title": "Gledališka predstava: Pika Nogavička in časovni stroj z obiskom Dedka Mraza",
+        "start_time": "2026-12-27T17:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-pika-nogavicka-in-casovni-stroj-z-obiskom-dedka-mraza/",
+        "flags": []
+      },
+      {
+        "title": "Nov muzikal Romane Krajnčan: Kako je Mravljica postala Huda",
+        "start_time": "2027-01-29T17:30:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Družinski muzikal, cena na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/nov-muzikal-romane-krajncan-kako-je-mravljica-postala-huda/",
+        "flags": []
+      },
+      {
+        "title": "Gledališka predstava: Skoraj najboljši cirkus",
+        "start_time": "2027-02-06T11:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Predstava je del abonmaja, vstopnice so tudi samostojne",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-skoraj-najboljsi-cirkus/",
+        "flags": []
+      },
+      {
+        "title": "Lutkovna predstava: Car živali",
+        "start_time": "2027-02-13T00:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Ura predstave na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/lutkovna-predstava-car-zivali/",
+        "flags": [
+          "time_unknown"
+        ]
+      },
+      {
+        "title": "Gledališka predstava: Kakčeve dogodivščine",
+        "start_time": "2027-02-20T00:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Ura predstave na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-kakceve-dogodivscine/",
+        "flags": [
+          "time_unknown"
+        ]
+      },
+      {
+        "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
+        "start_time": "2027-02-05T18:00:00+01:00",
+        "venue": "Citypark, pritličje pri trgovini Humanic",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Vsak prvi petek v mesecu ob 18.00. Datum za februar ni posebej objavljen",
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "flags": []
+      },
+      {
+        "title": "FEHTARJI: otroški koncert",
+        "start_time": "2027-02-12T17:00:00+01:00",
+        "venue": "Media center Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "Razprodano ob pregledu. Vstopnica za otroka do 15 let in za spremljevalca odraslega. 50 minut s Brassci",
+        "url": "https://topevent.si/en/event/fehtarji-otroski-koncert-ljubljana",
+        "flags": []
+      },
+      {
+        "title": "Kurentovanje: Sobotna karnevalska promenada",
+        "start_time": "2027-02-06T11:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Karnevalska sobota 6. 2., kurentov sejem 10.00-18.00 na Novem trgu",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ]
+      },
+      {
+        "title": "Kurentovanje: Otroški pustni ples",
+        "start_time": "2027-02-06T15:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Ples na prostem v maskah",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ]
+      },
+      {
+        "title": "Kurentovanje: Mednarodna etnografska in karnevalska povorka",
+        "start_time": "2027-02-07T12:00:00+01:00",
+        "venue": "Ptuj, trasa povorke",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Po povorki zabava na Mestnem trgu",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ]
+      },
+      {
+        "title": "Kurentovanje: Pustni torek",
+        "start_time": "2027-02-09T12:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Pokop pusta ob 13.00",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ]
+      },
+      {
+        "title": "Festival Perkmandlc: Predstava za otroke Perkmandlc",
+        "start_time": "2026-12-11T17:00:00+01:00",
+        "venue": "Kripta, Idrija",
+        "city": "Idrija",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni navedena. Ob 17.00 do 19.00 tudi delavnice za otroke na Mestnem trgu",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "flags": [
+          "outside_ljubljana"
+        ]
+      },
+      {
+        "title": "Festival Perkmandlc: Miklavževanje",
+        "start_time": "2026-12-05T17:00:00+01:00",
+        "venue": "Župnijska cerkev, Idrija",
+        "city": "Idrija",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni navedena",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "flags": [
+          "outside_ljubljana"
+        ]
+      },
+      {
+        "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
+        "start_time": "2026-12-05T00:00:00+01:00",
+        "venue": "Magazin Grando, Portorož",
+        "city": "Portorož",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Delavnice tudi 6. 12. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ]
+      },
+      {
+        "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
+        "start_time": "2026-12-06T00:00:00+01:00",
+        "venue": "Magazin Grando, Portorož",
+        "city": "Portorož",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ]
+      },
+      {
+        "title": "Praznik svete Lucije v Luciji",
+        "start_time": "2026-12-12T00:00:00+01:00",
+        "venue": "Lucija",
+        "city": "Lucija",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "20. praznik s koncerti, plesom, otroškimi dejavnostmi, sejmom. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ]
+      },
+      {
+        "title": "Morje zimskih doživetij: praznični sejem v Piranu in otroški program",
+        "start_time": "2026-12-18T00:00:00+01:00",
+        "venue": "Tartinijev trg, Piran",
+        "city": "Piran",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "18. 12. 2026 do 3. 1. 2027. Koncerti, otroške predstave, ustvarjalne delavnice. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://topevent.si/en/event/fehtarji-otroski-koncert-ljubljana",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:40+01:00"
+      },
+      {
+        "url": "https://www.lgl.si/spored-predstav",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.ljubljanskigrad.si/sl/dogodki/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.mojekarte.si/si/delavnica-unicef-ovih-punck-iz-cunj/vstopnice-1238076.html",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.mojekarte.si/si/zima-potrebuje-pomoc/vstopnice-1238077.html",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-pika-nogavicka-in-casovni-stroj-z-obiskom-dedka-mraza/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.kino-bezigrad.si/predstava/nov-muzikal-romane-krajncan-kako-je-mravljica-postala-huda/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-skoraj-najboljsi-cirkus/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.kino-bezigrad.si/predstava/lutkovna-predstava-car-zivali/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-kakceve-dogodivscine/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:39+01:00"
+      },
+      {
+        "url": "https://kurentovanje.net/eng/program/",
+        "pass": "slovenia",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:40+01:00"
+      },
+      {
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "pass": "slovenia",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:40+01:00"
+      },
+      {
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "pass": "slovenia",
+        "status": "ok",
+        "checked_at": "2026-12-03T10:28:40+01:00"
+      }
+    ],
+    "passes": {
+      "ljubljana": {
+        "status": "partial",
+        "reason": "Targeted re-check of leads from earlier runs, not a full pass"
+      },
+      "slovenia": {
+        "status": "partial",
+        "reason": "Targeted re-check of leads: Kurentovanje, Idrija, Portorož"
+      },
+      "concerts_generic": {
+        "status": "partial",
+        "reason": "One lead re-checked: Fehtarji"
+      },
+      "concerts_watchlist": {
+        "status": "skipped",
+        "reason": "Not part of this targeted request"
+      },
+      "free_entry": {
+        "status": "skipped",
+        "reason": "Not part of this targeted request"
+      },
+      "avto_moto": {
+        "status": "skipped",
+        "reason": "Not part of this targeted request"
+      }
+    },
+    "filtered": [],
+    "leads": [
+      {
+        "title": "Ta veseli dan kulture 3. 12. 2026, nacionalni program",
+        "url": "https://www.gov.si/zbirke/projekti-in-programi/ta-veseli-dan-kulture/",
+        "reason": "Stran omenja več kot 300 dogodkov, a podrobni seznam je na drugi strani ZVKDS, ki je v brskalniku ni bilo mogoče odpreti. Danes, več ljubljanskih ustanov že shranjenih"
+      },
+      {
+        "title": "Zimski srednjeveški dan, Celjski grad 13. in 14. 12. 2026",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/zimski-srednjeveski-dan/",
+        "reason": "Stran še vedno kaže izdajo 2025 (13. in 14. 12. 2025), datum za 2026 ni potrjen"
+      },
+      {
+        "title": "Fehtarji otroški koncert Celje 13. 2. 2027",
+        "url": "https://topevent.si/en/performer/fehtarji",
+        "reason": "Stran za Celje ni bila odprta. Ljubljanski termin je shranjen"
+      },
+      {
+        "title": "Zmajev karneval 2027 Ljubljana",
+        "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/zmajev-karneval",
+        "reason": "Stran kaže potekel dogodek brez novega datuma"
+      },
+      {
+        "title": "Dobrodelni Miklavžev koncert RTV 2026",
+        "url": "https://www.rtvslo.si/opz-in-mpz/aktualno",
+        "reason": "Stran omenja samo 33. koncert iz 2025, datum za 2026 ni objavljen"
+      },
+      {
+        "title": "Magnifico Superstar, Dvorana Stožice 25. 12. 2026",
+        "url": "https://www.eventim.si/event/bozicni-mjuzikl-magnifico-superstar-dvorana-stozice-21779046/",
+        "reason": "Božični mjuzikl za odrasle, vstopnice 44 do 196 €, brez otroških popustov. Izločeno kot ni za otroke"
+      },
+      {
+        "title": "7. Božičkova razstava okrašenih vozil, VW Oldtimer Klub",
+        "url": "https://vwoks.si/index.php?option=com_dpcalendar&view=event&id=93&calid=9&Itemid=110&lang=sl",
+        "reason": "Stran za ta dogodek kaže 29. 11. 2026 v Litiji, to je že mimo. Dogodek 12. 12. ni potrjen"
+      },
+      {
+        "title": "LGL spored januar in februar 2027",
+        "url": "https://www.lgl.si/spored-predstav",
+        "reason": "Spored se konča 31. 12. 2026, januarski termini še niso objavljeni"
+      },
+      {
+        "title": "Rdeča nit, Etnografski muzej, 17. 12., 21. 1., 18. 2.",
+        "url": "https://www.etno-muzej.si/sl/dogodki/rdeca-nit-kljuc-ki-odpira",
+        "reason": "Datumi potrjeni, a ure ni na strani. Prejšnji termin je bil 17.30. Treba odpreti stran vsakega termina"
+      },
+      {
+        "title": "Idrija Festival Perkmandlc: Barbarin sejem 5. 12., Ura pravljic 15. 12.",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "reason": "Sejem in knjižnična ura niso shranjeni. Po presoji prenizka vrednost za pot"
+      }
+    ],
+    "runtime_notes": [
+      "Leads from earlier run records were re-read in the user's Chrome, then stamped with fetch.py record.",
+      "LGL schedule was read with curl and a browser user agent, pages 1 to 4. It ends on 31 Dec 2026.",
+      "Kino Bežigrad pages for 13 and 20 Feb 2027 showed no time. Stored as time_unknown.",
+      "Portorož and Piran items show no start time on the festival page, stored as time_unknown."
+    ]
+  },
+  "results": {
+    "new": [
+      {
+        "title": "Skriti kotički, dan odprtih vrat v slovenski kulturi",
+        "start_time": "2026-12-03T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, preddverje Velikega odra",
+        "city": "Ljubljana",
+        "category": "odprta_vrata",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Voden ogled gledališča. 60 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261203_1600_5ca76d9669b8",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Skozi tisočere zgodbe",
+        "start_time": "2026-12-16T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": 5,
+        "is_free": true,
+        "price_text": "Prost vstop. Branje igralk in igralcev Lutkovnega gledališča Ljubljana. 30 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261216_1700_46fc618a02d8",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Zimske počitnice: Friderikove kulinarične delavnice",
+        "start_time": "2027-02-22T10:00:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "22. do 26. 2. 2027, vsak dan 10.00-13.00. Cena ni objavljena na seznamu dogodkov",
+        "url": "https://www.ljubljanskigrad.si/sl/dogodki/",
+        "flags": [],
+        "event_id": "event_20270222_1000_5678ac628554",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Grajski praznični sejem",
+        "start_time": "2026-12-03T11:00:00+01:00",
+        "venue": "Grajsko dvorišče, Ljubljanski grad",
+        "city": "Ljubljana",
+        "category": "pop_up",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "27. 11. 2026 do 6. 1. 2027, vsak dan 11.00-18.00. Cena vstopa ni objavljena",
+        "url": "https://www.ljubljanskigrad.si/sl/dogodki/",
+        "flags": [],
+        "event_id": "event_20261203_1100_2b6cbf682f18",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "FEHTARJI: otroški koncert",
+        "start_time": "2027-02-12T17:00:00+01:00",
+        "venue": "Media center Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "Razprodano ob pregledu. Vstopnica za otroka do 15 let in za spremljevalca odraslega. 50 minut s Brassci",
+        "url": "https://topevent.si/en/event/fehtarji-otroski-koncert-ljubljana",
+        "flags": [],
+        "event_id": "event_20270212_1700_602d62d88664",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Kurentovanje: Sobotna karnevalska promenada",
+        "start_time": "2027-02-06T11:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Karnevalska sobota 6. 2., kurentov sejem 10.00-18.00 na Novem trgu",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ],
+        "event_id": "event_20270206_1100_989266226e6a",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Kurentovanje: Otroški pustni ples",
+        "start_time": "2027-02-06T15:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Ples na prostem v maskah",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ],
+        "event_id": "event_20270206_1500_17b1977281b5",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Kurentovanje: Mednarodna etnografska in karnevalska povorka",
+        "start_time": "2027-02-07T12:00:00+01:00",
+        "venue": "Ptuj, trasa povorke",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Po povorki zabava na Mestnem trgu",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ],
+        "event_id": "event_20270207_1200_f528681f66a1",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Kurentovanje: Pustni torek",
+        "start_time": "2027-02-09T12:00:00+01:00",
+        "venue": "Ptuj, Mestni trg",
+        "city": "Ptuj",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na programski strani ni navedena. Pokop pusta ob 13.00",
+        "url": "https://kurentovanje.net/eng/program/",
+        "flags": [
+          "outside_ljubljana",
+          "travel"
+        ],
+        "event_id": "event_20270209_1200_f09b86463ce8",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Festival Perkmandlc: Miklavževanje",
+        "start_time": "2026-12-05T17:00:00+01:00",
+        "venue": "Župnijska cerkev, Idrija",
+        "city": "Idrija",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni navedena",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "flags": [
+          "outside_ljubljana"
+        ],
+        "event_id": "event_20261205_1700_c35da6dcdf1a",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
+        "start_time": "2026-12-05T00:00:00+01:00",
+        "venue": "Magazin Grando, Portorož",
+        "city": "Portorož",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Delavnice tudi 6. 12. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ],
+        "event_id": "event_20261205_0000_3805f5bff85a",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Morje zimskih doživetij: praznične delavnice za adventne venčke",
+        "start_time": "2026-12-06T00:00:00+01:00",
+        "venue": "Magazin Grando, Portorož",
+        "city": "Portorož",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ],
+        "event_id": "event_20261206_0000_8fc7068be3eb",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Praznik svete Lucije v Luciji",
+        "start_time": "2026-12-12T00:00:00+01:00",
+        "venue": "Lucija",
+        "city": "Lucija",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "20. praznik s koncerti, plesom, otroškimi dejavnostmi, sejmom. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ],
+        "event_id": "event_20261212_0000_a2c5dcf7a1ef",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      },
+      {
+        "title": "Morje zimskih doživetij: praznični sejem v Piranu in otroški program",
+        "start_time": "2026-12-18T00:00:00+01:00",
+        "venue": "Tartinijev trg, Piran",
+        "city": "Piran",
+        "category": "festival",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "18. 12. 2026 do 3. 1. 2027. Koncerti, otroške predstave, ustvarjalne delavnice. Ura na strani ni objavljena",
+        "url": "https://www.portoroz.si/en/gastronomy/culinary-events/the-sea-of-winter-adventures/",
+        "flags": [
+          "outside_ljubljana",
+          "travel",
+          "time_unknown"
+        ],
+        "event_id": "event_20261218_0000_c756e8b7e327",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00"
+      }
+    ],
+    "updated": [],
+    "expired": [],
+    "hidden": [],
+    "filtered": [
+      {
+        "title": "Čarovnik iz Oza",
+        "start_time": "2026-12-03T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Glasbena pravljica. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261203_1700_346dce439dfb",
+        "reason": "Likely duplicate of event_20261203_1700_243a93945326. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-04T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261204_1000_53eeecd68861",
+        "reason": "Likely duplicate of event_20261204_1000_d3cbc7fdbf8c. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Zverjašček",
+        "start_time": "2026-12-04T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261204_1700_af7685572bc8",
+        "reason": "Likely duplicate of event_20261204_1700_e9db26132d63. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Zverjašček",
+        "start_time": "2026-12-05T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261205_1100_428b785a48c8",
+        "reason": "Likely duplicate of event_20261205_1100_14c5b7b743f0. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-06T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261206_1100_a11493173029",
+        "reason": "Likely duplicate of event_20261206_1100_f5b48830d137. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Škrt škrt kra čof!",
+        "start_time": "2026-12-06T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261206_1800_b166d8b23c0f",
+        "reason": "Likely duplicate of event_20261206_1800_6d4de9940e0e. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand",
+        "start_time": "2026-12-08T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261208_1600_efaf95caca3b",
+        "reason": "Likely duplicate of event_20261208_1600_4b3523fe645c. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand",
+        "start_time": "2026-12-09T16:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261209_1630_2f1f728eec06",
+        "reason": "Likely duplicate of event_20261209_1630_2b51d0ed1468. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bi se gnetli na tej metli?",
+        "start_time": "2026-12-09T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 50 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261209_1800_48a7e260fcd5",
+        "reason": "Likely duplicate of event_20261209_1800_3b376b5c7722. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-12T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261212_1100_32209a480c20",
+        "reason": "Likely duplicate of event_20261212_1100_4b50659425c0. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-12T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261212_1600_1fd5eda5fe14",
+        "reason": "Likely duplicate of event_20261212_1600_578f4580ea92. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Medved in mali",
+        "start_time": "2026-12-12T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 2,
+        "is_free": null,
+        "price_text": "Lutkovna spletenka. 35 minut. Priporočeno 2+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261212_1700_ead190ee0038",
+        "reason": "Likely duplicate of event_20261212_1700_90da107b2f6b. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Medo in Pujsi",
+        "start_time": "2026-12-13T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 45 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261213_1000_c9c954bb09c5",
+        "reason": "Likely duplicate of event_20261213_1000_92f083201dda. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-13T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261213_1100_e2a3cd969bad",
+        "reason": "Likely duplicate of event_20261213_1100_62e29c28e6de. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Medved in mali",
+        "start_time": "2026-12-13T12:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 2,
+        "is_free": null,
+        "price_text": "Lutkovna spletenka. 35 minut. Priporočeno 2+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261213_1200_f22ef3281b55",
+        "reason": "Likely duplicate of event_20261213_1200_052ca9232905. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-13T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261213_1600_a77a316ed820",
+        "reason": "Likely duplicate of event_20261213_1600_d9b0f9994e88. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Sovica Oka",
+        "start_time": "2026-12-14T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Marionetna predstava. 45 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261214_1730_e9a45c3e7156",
+        "reason": "Likely duplicate of event_20261214_1730_84a69fa01577. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan",
+        "start_time": "2026-12-15T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261215_1800_c7695395b121",
+        "reason": "Likely duplicate of event_20261215_1800_fede022c15b1. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Kdo je napravil Vidku srajčico",
+        "start_time": "2026-12-16T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261216_1700_c6f65ad440c1",
+        "reason": "Likely duplicate of event_20261216_1700_c2ebe61bac16. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-18T16:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261218_1630_5f46f8ef7c11",
+        "reason": "Likely duplicate of event_20261218_1630_dd42267c1315. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Minizaver in Dino",
+        "start_time": "2026-12-18T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261218_1700_48811e8a7084",
+        "reason": "Likely duplicate of event_20261218_1700_8f258ff2b46e. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-18T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261218_1730_61fed2b30112",
+        "reason": "Likely duplicate of event_20261218_1730_20efdea47c36. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-19T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261219_1000_32273a03e91a",
+        "reason": "Likely duplicate of event_20261219_1000_4202b8c82a7c. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-19T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261219_1100_ff2563e6bb11",
+        "reason": "Likely duplicate of event_20261219_1100_2932a70d951d. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-19T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261219_1700_f80b54290771",
+        "reason": "Likely duplicate of event_20261219_1700_dece5cc46f21. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-19T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261219_1800_f5656a6f871a",
+        "reason": "Likely duplicate of event_20261219_1800_9a3f96279a17. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-20T10:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261220_1000_a7513752897e",
+        "reason": "Likely duplicate of event_20261220_1000_79bb9e2b820c. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-20T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261220_1100_d340c8204dd2",
+        "reason": "Likely duplicate of event_20261220_1100_bdce5bf4ced7. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Minizaver in Dino",
+        "start_time": "2026-12-20T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Veliki oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261220_1700_d7613b399aad",
+        "reason": "Likely duplicate of event_20261220_1700_aa1d0c50869d. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-20T17:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261220_1730_b6c9dcc74ccb",
+        "reason": "Likely duplicate of event_20261220_1730_f6d9cc6825b5. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Štiri črne mravljice",
+        "start_time": "2026-12-20T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 35 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261220_1800_d9a79aae5215",
+        "reason": "Likely duplicate of event_20261220_1800_8290ed3456d9. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Ostržek",
+        "start_time": "2026-12-21T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Lutkovno-cirkuška predstava. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261221_1800_a3c58d821bc1",
+        "reason": "Likely duplicate of event_20261221_1800_780216becf0d. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Palčica",
+        "start_time": "2026-12-22T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 40 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261222_1800_9893350f11da",
+        "reason": "Likely duplicate of event_20261222_1800_190720231b22. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Ostržek",
+        "start_time": "2026-12-23T18:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Šentjakobski oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 6,
+        "is_free": null,
+        "price_text": "Lutkovno-cirkuška predstava. 60 minut. Priporočeno 6+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261223_1800_76d32e3115bf",
+        "reason": "Likely duplicate of event_20261223_1800_4c3aaa87cf93. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261228_1030_9e3cd789f020",
+        "reason": "Likely duplicate of event_20261228_1030_6c670ac71e5d. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261228_1600_3d6f50ddd881",
+        "reason": "Likely duplicate of event_20261228_1600_a84a33245dd5. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-28T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261228_1700_fc09decbf784",
+        "reason": "Likely duplicate of event_20261228_1700_7d3cd2bd36a8. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261229_1030_5ea9d2651dc3",
+        "reason": "Likely duplicate of event_20261229_1030_8936ed507990. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261229_1100_529134bea52b",
+        "reason": "Likely duplicate of event_20261229_1100_82d8c6f62742. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-29T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261229_1600_9af6376c72f7",
+        "reason": "Likely duplicate of event_20261229_1600_1000c65e3af1. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T10:30:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261230_1030_16e7978f58e6",
+        "reason": "Likely duplicate of event_20261230_1030_db9820a9d979. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261230_1100_fd74c7a80a74",
+        "reason": "Likely duplicate of event_20261230_1100_24656f6c0ca6. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-30T17:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261230_1700_67430babc51b",
+        "reason": "Likely duplicate of event_20261230_1700_6c41da1f07ba. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Mišek Julijan in pozdrav dedka Mraza",
+        "start_time": "2026-12-31T11:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Mali oder",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 3,
+        "is_free": null,
+        "price_text": "Lutkovna predstava. 30 minut. Priporočeno 3+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [],
+        "event_id": "event_20261231_1100_4f44062fd0b7",
+        "reason": "Likely duplicate of event_20261231_1100_9635afb902e0. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Bikec Ferdinand in pozdrav dedka Mraza",
+        "start_time": "2026-12-31T16:00:00+01:00",
+        "venue": "Lutkovno gledališče Ljubljana, Oder pod zvezdami",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": 5,
+        "is_free": null,
+        "price_text": "Gibalno-lutkovna predstava. 50 minut. Priporočeno 5+",
+        "url": "https://www.lgl.si/spored-predstav",
+        "flags": [
+          "age_stretch"
+        ],
+        "event_id": "event_20261231_1600_d9db9a2c0490",
+        "reason": "Likely duplicate of event_20261231_1600_fe08653c65cc. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Delavnica UNICEF-ovih punčk iz cunj",
+        "start_time": "2026-12-07T17:30:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "delavnica",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "30 €. Vodstvo in delavnica izdelovanja UNICEF-ovih punčk iz cunj. Grad ga uvršča med dogodke za otroke. Mojekarte navaja Zmajev brlog",
+        "url": "https://www.mojekarte.si/si/delavnica-unicef-ovih-punck-iz-cunj/vstopnice-1238076.html",
+        "flags": [],
+        "event_id": "event_20261207_1730_d342e3a575f8",
+        "reason": "Likely duplicate of event_20261207_1730_0aa2134f3bf1. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Zima potrebuje pomoč: pravljično vodstvo z delavnico in obiskom dedka Mraza",
+        "start_time": "2026-12-15T17:00:00+01:00",
+        "venue": "Ljubljanski grad, zbirno mesto most pred glavnim vhodom",
+        "city": "Ljubljana",
+        "category": "pravljice",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "7 € (+1 € strošek obdelave). 17.00-18.30. Razprodano ob pregledu",
+        "url": "https://www.mojekarte.si/si/zima-potrebuje-pomoc/vstopnice-1238077.html",
+        "flags": [],
+        "event_id": "event_20261215_1700_21472720bc8b",
+        "reason": "Likely duplicate of event_20261215_1700_151996a54c4a. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Gledališka predstava: Pika Nogavička in časovni stroj z obiskom Dedka Mraza",
+        "start_time": "2026-12-27T17:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-pika-nogavicka-in-casovni-stroj-z-obiskom-dedka-mraza/",
+        "flags": [],
+        "event_id": "event_20261227_1700_ed9dc25a2b59",
+        "reason": "Likely duplicate of event_20261227_1700_be0f50a85524. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Nov muzikal Romane Krajnčan: Kako je Mravljica postala Huda",
+        "start_time": "2027-01-29T17:30:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Družinski muzikal, cena na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/nov-muzikal-romane-krajncan-kako-je-mravljica-postala-huda/",
+        "flags": [],
+        "event_id": "event_20270129_1730_3aa41d7127c5",
+        "reason": "Likely duplicate of event_20270129_1730_c51c3886fc9c. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Gledališka predstava: Skoraj najboljši cirkus",
+        "start_time": "2027-02-06T11:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Predstava je del abonmaja, vstopnice so tudi samostojne",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-skoraj-najboljsi-cirkus/",
+        "flags": [],
+        "event_id": "event_20270206_1100_ef7dae4ce435",
+        "reason": "Likely duplicate of event_20270206_1100_74d75c617c95. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Lutkovna predstava: Car živali",
+        "start_time": "2027-02-13T00:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Ura predstave na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/lutkovna-predstava-car-zivali/",
+        "flags": [
+          "time_unknown"
+        ],
+        "event_id": "event_20270213_0000_488cebe674ed",
+        "reason": "Likely duplicate of event_20270213_1100_9bb55ea8561f. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Gledališka predstava: Kakčeve dogodivščine",
+        "start_time": "2027-02-20T00:00:00+01:00",
+        "venue": "Kino Bežigrad, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "8,10 €. Ura predstave na strani ni prikazana",
+        "url": "https://www.kino-bezigrad.si/predstava/gledaliska-predstava-kakceve-dogodivscine/",
+        "flags": [
+          "time_unknown"
+        ],
+        "event_id": "event_20270220_0000_93819234a7f5",
+        "reason": "Likely duplicate of event_20270220_1100_295eb1bd6797. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
+        "start_time": "2027-02-05T18:00:00+01:00",
+        "venue": "Citypark, pritličje pri trgovini Humanic",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno. Vsak prvi petek v mesecu ob 18.00. Datum za februar ni posebej objavljen",
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "flags": [],
+        "event_id": "event_20270205_1800_8cb8866a9f38",
+        "reason": "Likely duplicate of event_20270205_1800_688653d856cd. Pass that event_id to refresh it"
+      },
+      {
+        "title": "Festival Perkmandlc: Predstava za otroke Perkmandlc",
+        "start_time": "2026-12-11T17:00:00+01:00",
+        "venue": "Kripta, Idrija",
+        "city": "Idrija",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": null,
+        "price_text": "Cena na strani ni navedena. Ob 17.00 do 19.00 tudi delavnice za otroke na Mestnem trgu",
+        "url": "https://www.zgodovinska-mesta.si/prireditve/veseli-december-v-idriji/",
+        "flags": [
+          "outside_ljubljana"
+        ],
+        "event_id": "event_20261211_1700_155dcb13e6aa",
+        "reason": "Likely duplicate of event_20261211_1700_2d08ad58bec2. Pass that event_id to refresh it"
+      }
+    ],
+    "deferred": [],
+    "unchanged": []
+  },
+  "after_sha256": "daf6e3d81c92e7f54e4dfa37024d1da06c12e7d9b76443a9956acfd8b0cd2022"
+}
