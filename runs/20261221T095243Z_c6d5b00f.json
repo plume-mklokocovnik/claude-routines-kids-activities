@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "input": {
+    "schema_version": 1,
+    "run_id": "20261221T095243Z_c6d5b00f",
+    "started_at": "2026-12-21T10:52:43+01:00",
+    "base_sha256": "c6d5b00f22bad87ebca41d74cba6eaffecd29f5d4a5de589730ae3af76b59295",
+    "candidates": [
+      {
+        "event_id": "event_20270212_1700_602d62d88664",
+        "title": "FEHTARJI: otroški koncert",
+        "start_time": "2027-02-12T18:00:00+01:00",
+        "venue": "Media center Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "Razprodano ob pregledu. Otroci do dopolnjenega 16. leta 6,00 €, odrasla vstopnica za spremljevalce 12,00 €. 50 minut s Brassci",
+        "url": "https://otroskoveselje.si/ponudba/fehtarji-otroski-koncert-ljubljana/",
+        "flags": []
+      },
+      {
+        "event_id": "event_20261226_1930_65224924ee71",
+        "title": "Glasbeni program na Pogačarjevem trgu: Mladi Gamsi",
+        "start_time": "2026-12-26T19:30:00+01:00",
+        "venue": "Pogačarjev trg",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Vstopnine ni. Program na Pogačarjevem trgu 4. do 30. 12., 19.30-22.30",
+        "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
+        "flags": []
+      },
+      {
+        "event_id": "event_20270101_1800_8a287defe37d",
+        "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
+        "start_time": "2027-01-01T18:00:00+01:00",
+        "venue": "Citypark, pritličje pri trgovini Humanic, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno",
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "flags": [
+          "age_stretch",
+          "cancelled"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://topevent.si/en/event/fehtarji-otroski-koncert-ljubljana",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:52:55+01:00"
+      },
+      {
+        "url": "https://otroskoveselje.si/",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:53:05+01:00"
+      },
+      {
+        "url": "https://www.otroskoveselje.si/",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:53:06+01:00"
+      },
+      {
+        "url": "https://fehtarji.si/",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:53:06+01:00"
+      },
+      {
+        "url": "https://otroskoveselje.si/ponudba/fehtarji-otroski-koncert-ljubljana/",
+        "pass": "concerts_generic",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:53:24+01:00"
+      },
+      {
+        "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
+        "pass": "concerts_watchlist",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:52:57+01:00"
+      },
+      {
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "pass": "ljubljana",
+        "status": "ok",
+        "checked_at": "2026-12-21T10:52:56+01:00"
+      }
+    ],
+    "passes": {
+      "ljubljana": {
+        "status": "partial",
+        "reason": "Correction run. Only the Citypark children's theatre page was re-read"
+      },
+      "slovenia": {
+        "status": "skipped",
+        "reason": "Correction run for three stored events, no discovery"
+      },
+      "concerts_generic": {
+        "status": "partial",
+        "reason": "Correction run. Only the Fehtarji children's concert pages were re-read"
+      },
+      "concerts_watchlist": {
+        "status": "partial",
+        "reason": "Correction run. Only the Pogačarjev trg programme page was re-read"
+      },
+      "free_entry": {
+        "status": "skipped",
+        "reason": "Correction run for three stored events, no discovery"
+      },
+      "avto_moto": {
+        "status": "skipped",
+        "reason": "Correction run for three stored events, no discovery"
+      }
+    },
+    "filtered": [],
+    "leads": [
+      {
+        "title": "Citypark brezplačna predstava 5. 2. 2027",
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "reason": "Stran navaja le 8. 1. 2027 (Pogumna Fonzi). Februarski termin še ni objavljen, zato shranjeni event_20270205_1800_688653d856cd ostaja nespremenjen"
+      }
+    ],
+    "runtime_notes": [
+      "Correction run after sweep 20261221T093405Z_c4c2c36c. Fehtarji 12. 2. moved from 17:00 to 18:00: otroskoveselje.si, dogodki-slovenija.si, Bandsintown and Apple Music list 18:00, topevent.si lists 17:00.",
+      "Pogačarjev trg 26. 12.: the organiser programme now lists Mladi Gamsi instead of Dejan Dogaja. Title corrected under the same ID.",
+      "Citypark 1. 1.: the January show moved to Friday 8. 1. (Pogumna Fonzi, event_20270108_1800_7c6d53384bbf). The 1. 1. row carries the cancelled flag."
+    ]
+  },
+  "results": {
+    "new": [],
+    "updated": [
+      {
+        "title": "FEHTARJI: otroški koncert",
+        "start_time": "2027-02-12T18:00:00+01:00",
+        "venue": "Media center Ljubljana",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": false,
+        "price_text": "Razprodano ob pregledu. Otroci do dopolnjenega 16. leta 6,00 €, odrasla vstopnica za spremljevalce 12,00 €. 50 minut s Brassci",
+        "url": "https://otroskoveselje.si/ponudba/fehtarji-otroski-koncert-ljubljana/",
+        "flags": [],
+        "event_id": "event_20270212_1700_602d62d88664",
+        "status": "active",
+        "first_seen": "2026-12-03T10:23:56+01:00",
+        "decision": "rejected",
+        "decided_at": "2026-12-03T10:17:49Z",
+        "before": {
+          "title": "FEHTARJI: otroški koncert",
+          "start_time": "2027-02-12T17:00:00+01:00",
+          "venue": "Media center Ljubljana",
+          "city": "Ljubljana",
+          "category": "koncert",
+          "age_min": null,
+          "is_free": false,
+          "price_text": "Razprodano ob pregledu. Vstopnica za otroka do 15 let in za spremljevalca odraslega. 50 minut s Brassci",
+          "url": "https://topevent.si/en/event/fehtarji-otroski-koncert-ljubljana",
+          "flags": [],
+          "event_id": "event_20270212_1700_602d62d88664",
+          "status": "active",
+          "first_seen": "2026-12-03T10:23:56+01:00",
+          "decision": "rejected",
+          "decided_at": "2026-12-03T10:17:49Z"
+        }
+      },
+      {
+        "title": "Glasbeni program na Pogačarjevem trgu: Mladi Gamsi",
+        "start_time": "2026-12-26T19:30:00+01:00",
+        "venue": "Pogačarjev trg",
+        "city": "Ljubljana",
+        "category": "koncert",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Vstopnine ni. Program na Pogačarjevem trgu 4. do 30. 12., 19.30-22.30",
+        "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
+        "flags": [],
+        "event_id": "event_20261226_1930_65224924ee71",
+        "status": "active",
+        "first_seen": "2026-12-03T10:18:20+01:00",
+        "decision": "interested",
+        "decided_at": "2026-12-03T10:16:03Z",
+        "before": {
+          "title": "Glasbeni program na Pogačarjevem trgu: Dejan Dogaja",
+          "start_time": "2026-12-26T19:30:00+01:00",
+          "venue": "Pogačarjev trg",
+          "city": "Ljubljana",
+          "category": "koncert",
+          "age_min": null,
+          "is_free": true,
+          "price_text": "Vstopnine ni. Program na Pogačarjevem trgu 4. do 30. 12., 19.30-22.30",
+          "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
+          "flags": [],
+          "event_id": "event_20261226_1930_65224924ee71",
+          "status": "active",
+          "first_seen": "2026-12-03T10:18:20+01:00",
+          "decision": "interested",
+          "decided_at": "2026-12-03T10:16:03Z"
+        }
+      },
+      {
+        "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
+        "start_time": "2027-01-01T18:00:00+01:00",
+        "venue": "Citypark, pritličje pri trgovini Humanic, Ljubljana",
+        "city": "Ljubljana",
+        "category": "lutke",
+        "age_min": null,
+        "is_free": true,
+        "price_text": "Brezplačno",
+        "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+        "flags": [
+          "age_stretch",
+          "cancelled"
+        ],
+        "event_id": "event_20270101_1800_8a287defe37d",
+        "status": "active",
+        "first_seen": "2026-10-08T09:06:20+02:00",
+        "decision": "maybe",
+        "decided_at": "2026-10-11T11:21:33Z",
+        "before": {
+          "title": "Brezplačna gledališka predstava za otroke (prvi petek v mesecu)",
+          "start_time": "2027-01-01T18:00:00+01:00",
+          "venue": "Citypark, pritličje pri trgovini Humanic, Ljubljana",
+          "city": "Ljubljana",
+          "category": "lutke",
+          "age_min": null,
+          "is_free": true,
+          "price_text": "Brezplačno",
+          "url": "https://www.citypark.si/si/otroci/gledaliske-predstave-za-otroke/",
+          "flags": [
+            "age_stretch"
+          ],
+          "event_id": "event_20270101_1800_8a287defe37d",
+          "status": "active",
+          "first_seen": "2026-10-08T09:06:20+02:00",
+          "decision": "maybe",
+          "decided_at": "2026-10-11T11:21:33Z"
+        }
+      }
+    ],
+    "expired": [],
+    "hidden": [],
+    "filtered": [],
+    "deferred": [],
+    "unchanged": []
+  },
+  "after_sha256": "298d5142c17e45a59537cda358df3abe2c8fcdd5d211bf8bcf20fec236326fce"
+}
