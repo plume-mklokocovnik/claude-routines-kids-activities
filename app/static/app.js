@@ -1037,50 +1037,12 @@ function whenFacts(card) {
 }
 
 // "Dodaj v koledar" opens Google Calendar with a prefilled new event. The event
-// runs one hour, or all day when the source gives no time. The info page can
-// store the ID of the calendar the event should land in, in this browser only.
-// With none stored, Google Calendar uses the account's default calendar.
-const CALENDAR_KEY = 'kids-calendar-id';
+// runs one hour, or all day when the source gives no time. Set CALENDAR_SRC to
+// the ID of the calendar the event should land in (Google Calendar, Settings,
+// the calendar's "Integrate calendar" section). Left empty, Google Calendar
+// uses the account's default calendar.
+const CALENDAR_SRC = '';
 const ISO_START = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/;
-
-function storedCalendar() {
-  try { return (browserStorage().getItem(CALENDAR_KEY) || '').trim(); } catch (error) { return ''; }
-}
-
-function renderCalendarSettings() {
-  const id = storedCalendar();
-  el('cal-state').textContent = id ? 'Nastavljen' : 'Privzeti koledar';
-  el('cal-state').dataset.mode = id ? 'on' : 'off';
-  el('cal-clear').hidden = !id;
-  el('cal-id').value = id;
-}
-
-function saveCalendar() {
-  const value = el('cal-id').value.trim();
-  if (!value) { clearCalendar(); return; }
-  try {
-    browserStorage().setItem(CALENDAR_KEY, value);
-    toast('Koledar je shranjen v tej napravi.');
-  } catch (error) {
-    toast('Brskalnik koledarja ne shranjuje.', true);
-  }
-  renderCalendarSettings();
-}
-
-function clearCalendar() {
-  try { browserStorage().removeItem(CALENDAR_KEY); } catch (error) { /* nothing stored */ }
-  toast('Uporabljen bo privzeti koledar.');
-  renderCalendarSettings();
-}
-
-function wireCalendarSettings() {
-  el('cal-save').addEventListener('click', saveCalendar);
-  el('cal-clear').addEventListener('click', clearCalendar);
-  el('cal-id').addEventListener('keydown', (event) => {
-    if (event.key === 'Enter') { event.preventDefault(); saveCalendar(); }
-  });
-  renderCalendarSettings();
-}
 
 function calendarStamp(date) {
   return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
@@ -1105,8 +1067,7 @@ function calendarUrl(card) {
     location: place,
     details: card.url || '',
   });
-  const src = storedCalendar();
-  if (src) params.set('src', src);
+  if (CALENDAR_SRC) params.set('src', CALENDAR_SRC);
   return `https://calendar.google.com/calendar/render?${params}`;
 }
 
@@ -1599,7 +1560,6 @@ function wire() {
   });
   el('handoff-close').addEventListener('click', () => { el('handoff').hidden = true; });
   wireQuick();
-  wireCalendarSettings();
   wireFilters();
   wireSelection();
 
