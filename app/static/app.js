@@ -1036,12 +1036,22 @@ function whenFacts(card) {
   return [`${card.day}, ${card.date_long}`, card.time === '?' ? 'Ura ni znana' : `ob ${card.time}`];
 }
 
-// "Dodaj v koledar": on Android an intent link opens the phone's own calendar app
-// (Samsung Calendar included) with a prefilled new event. Elsewhere the same
-// event downloads as an .ics file. The event runs one hour, or all day when
-// the source gives no time.
+// "Dodaj v koledar". On Android the button first tries an intent link, which
+// asks the phone's calendar app (Samsung Calendar included) for a new event.
+// If no app takes over within a moment it falls back to an .ics download.
+// Anywhere else it is a plain .ics download. A small log under the button
+// shows what happened, for debugging on the phone.
 const ISO_START = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/;
+const IS_ANDROID = /android/i.test(navigator.userAgent);
 let calendarFile = '';
+
+function calDebug(text) {
+  const stamp = new Date().toISOString().slice(11, 23);
+  const line = `${stamp} ${text}`;
+  console.log('[koledar]', text);
+  const box = el('d-cal-debug');
+  if (box) box.textContent += `${box.textContent ? '\n' : ''}${line}`;
+}
 
 function calendarEvent(card) {
   const match = ISO_START.exec(card.start_iso || '');
@@ -1063,45 +1073,83 @@ function icsText(text) {
   return String(text).replace(/\\/g, '\\\\').replace(/[;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
 }
 
-function calendarHref(card) {
-  const ev = calendarEvent(card);
-  if (!ev) return '';
-  if (/android/i.test(navigator.userAgent)) {
-    const extras = [
-      `S.title=${encodeURIComponent(ev.title)}`,
-      `S.eventLocation=${encodeURIComponent(ev.place)}`,
-      `S.description=${encodeURIComponent(ev.url)}`,
-      `l.beginTime=${ev.begin.getTime()}`,
-      `l.endTime=${ev.end.getTime()}`,
-    ];
-    if (ev.allDay) extras.push('B.allDay=true');
-    return `intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/event;${extras.join(';')};end`;
-  }
+function calendarIntent(ev) {
+  const extras = [
+    `S.title=${encodeURIComponent(ev.title)}`,
+    `S.eventLocation=${encodeURIComponent(ev.place)}`,
+    `S.description=${encodeURIComponent(ev.url)}`,
+    `l.beginTime=${ev.begin.getTime()}`,
+    `l.endTime=${ev.end.getTime()}`,
+  ];
+  if (ev.allDay) extras.push('B.allDay=true');
+  return `intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/event;${extras.join(';')};end`;
+}
+
+function calendarIcs(card, ev) {
   const lines = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//kids-activities//sl', 'BEGIN:VEVENT',
     `UID:${card.event_id}@kids-activities`, `DTSTAMP:${icsStamp(new Date())}`,
-    `DTSTART:${icsStamp(ev.begin)}`, `DTEND:${icsStamp(ev.end)}`,
+    ev.allDay ? `DTSTART;VALUE=DATE:${card.day_iso.replace(/-/g, '')}` : `DTSTART:${icsStamp(ev.begin)}`,
+    ev.allDay ? `DTEND;VALUE=DATE:${icsStamp(ev.end).slice(0, 8)}` : `DTEND:${icsStamp(ev.end)}`,
     `SUMMARY:${icsText(ev.title)}`, `LOCATION:${icsText(ev.place)}`,
     `DESCRIPTION:${icsText(ev.url)}`, 'END:VEVENT', 'END:VCALENDAR',
   ];
-  if (ev.allDay) {
-    lines[lines.findIndex((l) => l.startsWith('DTSTART'))] = `DTSTART;VALUE=DATE:${card.day_iso.replace(/-/g, '')}`;
-    lines[lines.findIndex((l) => l.startsWith('DTEND'))] =
-      `DTEND;VALUE=DATE:${icsStamp(ev.end).slice(0, 8)}`;
-  }
   if (calendarFile) URL.revokeObjectURL(calendarFile);
   calendarFile = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/calendar' }));
   return calendarFile;
 }
 
+function downloadIcs() {
+  const link = el('d-cal');
+  const temp = document.createElement('a');
+  temp.href = link.href;
+  temp.download = 'dogodek.ics';
+  document.body.appendChild(temp);
+  temp.click();
+  temp.remove();
+}
+
 function fillCalendar(card) {
   const link = el('d-cal');
-  const href = calendarHref(card);
-  link.hidden = !href;
-  if (!href) return;
-  link.href = href;
-  if (href.startsWith('blob:')) link.download = 'dogodek.ics';
-  else link.removeAttribute('download');
+  const ev = calendarEvent(card);
+  link.hidden = !ev;
+  el('d-cal-debug').textContent = '';
+  if (!ev) return;
+  link.href = calendarIcs(card, ev);
+  link.download = 'dogodek.ics';
+  calDebug(`pripravljeno: android=${IS_ANDROID} standalone=${matchMedia('(display-mode: standalone)').matches}`);
+  calDebug(`ua=${navigator.userAgent}`);
+  if (IS_ANDROID) calDebug(`intent=${calendarIntent(ev)}`);
+}
+
+function startCalendar(event) {
+  const card = dialog.card;
+  const ev = card && calendarEvent(card);
+  calDebug('klik');
+  if (!ev || !IS_ANDROID) {
+    calDebug('ni Android: navadna datoteka .ics');
+    return;
+  }
+  event.preventDefault();
+  let left = false;
+  const leave = (name) => () => { left = true; calDebug(`${name}: aplikacija se je odprla`); };
+  const onVisible = () => { if (document.hidden) leave('visibilitychange')(); };
+  document.addEventListener('visibilitychange', onVisible, { once: true });
+  window.addEventListener('pagehide', leave('pagehide'), { once: true });
+  window.addEventListener('blur', leave('blur'), { once: true });
+  try {
+    calDebug('odpiram intent');
+    window.location.href = calendarIntent(ev);
+  } catch (error) {
+    calDebug(`napaka intent: ${error.message}`);
+  }
+  setTimeout(() => {
+    document.removeEventListener('visibilitychange', onVisible);
+    if (left) return;
+    calDebug('intent ni nič odprl, prenašam .ics');
+    toast('Koledar se ni odprl, prenašam datoteko .ics', true);
+    try { downloadIcs(); } catch (error) { calDebug(`napaka ics: ${error.message}`); }
+  }, 1500);
 }
 
 function fillDecision(card) {
@@ -1229,6 +1277,7 @@ function wireDetails() {
     if (close) closeDetails();
   });
   el('details-close').addEventListener('click', closeDetails);
+  el('d-cal').addEventListener('click', startCalendar);
   el('sheet').addEventListener('click', (event) => {
     const ai = event.target.closest('[data-ai]');
     if (ai && dialog.card) askAi(ai.dataset.ai, dialog.card);
