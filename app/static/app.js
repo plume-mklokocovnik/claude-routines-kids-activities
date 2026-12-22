@@ -1036,6 +1036,74 @@ function whenFacts(card) {
   return [`${card.day}, ${card.date_long}`, card.time === '?' ? 'Ura ni znana' : `ob ${card.time}`];
 }
 
+// "V koledar": on Android an intent link opens the phone's own calendar app
+// (Samsung Calendar included) with a prefilled new event. Elsewhere the same
+// event downloads as an .ics file. The event runs one hour, or all day when
+// the source gives no time.
+const ISO_START = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/;
+let calendarFile = '';
+
+function calendarEvent(card) {
+  const match = ISO_START.exec(card.start_iso || '');
+  if (!match) return null;
+  const allDay = card.time === '?';
+  // Calendar apps expect an all-day event to start at UTC midnight of its date.
+  const begin = new Date(allDay ? `${match[1]}T00:00:00Z` : card.start_iso);
+  if (Number.isNaN(begin.getTime())) return null;
+  const end = new Date(begin.getTime() + (allDay ? 24 : 1) * 3600 * 1000);
+  const place = [card.venue, card.city].filter((part) => part && part !== '?').join(', ');
+  return { title: card.title, place, url: card.url || '', allDay, begin, end };
+}
+
+function icsStamp(date) {
+  return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+}
+
+function icsText(text) {
+  return String(text).replace(/\\/g, '\\\\').replace(/[;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
+}
+
+function calendarHref(card) {
+  const ev = calendarEvent(card);
+  if (!ev) return '';
+  if (/android/i.test(navigator.userAgent)) {
+    const extras = [
+      `S.title=${encodeURIComponent(ev.title)}`,
+      `S.eventLocation=${encodeURIComponent(ev.place)}`,
+      `S.description=${encodeURIComponent(ev.url)}`,
+      `l.beginTime=${ev.begin.getTime()}`,
+      `l.endTime=${ev.end.getTime()}`,
+    ];
+    if (ev.allDay) extras.push('B.allDay=true');
+    return `intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/event;${extras.join(';')};end`;
+  }
+  const lines = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//kids-activities//sl', 'BEGIN:VEVENT',
+    `UID:${card.event_id}@kids-activities`, `DTSTAMP:${icsStamp(new Date())}`,
+    `DTSTART:${icsStamp(ev.begin)}`, `DTEND:${icsStamp(ev.end)}`,
+    `SUMMARY:${icsText(ev.title)}`, `LOCATION:${icsText(ev.place)}`,
+    `DESCRIPTION:${icsText(ev.url)}`, 'END:VEVENT', 'END:VCALENDAR',
+  ];
+  if (ev.allDay) {
+    lines[lines.findIndex((l) => l.startsWith('DTSTART'))] = `DTSTART;VALUE=DATE:${card.day_iso.replace(/-/g, '')}`;
+    lines[lines.findIndex((l) => l.startsWith('DTEND'))] =
+      `DTEND;VALUE=DATE:${icsStamp(ev.end).slice(0, 8)}`;
+  }
+  if (calendarFile) URL.revokeObjectURL(calendarFile);
+  calendarFile = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/calendar' }));
+  return calendarFile;
+}
+
+function fillCalendar(card) {
+  const link = el('d-cal');
+  const href = calendarHref(card);
+  link.hidden = !href;
+  if (!href) return;
+  link.href = href;
+  if (href.startsWith('blob:')) link.download = 'dogodek.ics';
+  else link.removeAttribute('download');
+}
+
 function fillDecision(card) {
   el('d-decide').hidden = !dialog.decide;
   const current = card.decision || '';
@@ -1084,6 +1152,7 @@ function fillDetails(card) {
   source.hidden = !card.url;
   if (card.url) source.href = card.url;
   el('d-maps').href = card.maps;
+  fillCalendar(card);
   fillDecision(card);
 }
 

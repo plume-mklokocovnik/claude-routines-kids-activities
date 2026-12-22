@@ -83,6 +83,7 @@ def card(event):
         "month_long": (f"{render.MONTHS[start.month - 1].capitalize()} {start.year}"
                        if start else "Brez datuma"),
         "time": render.hour_text(event, start),
+        "start_iso": event.get("start_time") if start else "",
         "age": f"{age}+" if isinstance(age, int) else "?",
         "price": (event.get("price_text") or "").strip(),
         "is_free": event.get("is_free") is True,
