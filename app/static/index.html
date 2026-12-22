@@ -203,6 +203,26 @@
               <a class="quick-link" id="quick-new" target="_blank" rel="noopener noreferrer">Ustvari žeton ↗</a>
             </div>
           </section>
+          <section class="panel quick" id="cal-settings" aria-labelledby="cal-title">
+            <div class="quick-head">
+              <h3 class="panel-title" id="cal-title">Koledar</h3>
+              <span class="quick-state" id="cal-state">Privzeti koledar</span>
+            </div>
+            <p class="quick-text">
+              Neobvezno. ID koledarja (npr. Družina), v katerega gumb »Dodaj v koledar« doda dogodek.
+              Najdeš ga v Google Koledarju: Nastavitve, koledar, Integracija koledarja. Če je prazno,
+              se uporabi tvoj privzeti koledar. Velja le v tej napravi.
+            </p>
+            <div class="quick-form">
+              <input class="quick-input" id="cal-id" type="text" autocomplete="off"
+                     autocapitalize="off" spellcheck="false" placeholder="ID koledarja"
+                     aria-label="ID Google koledarja za to napravo">
+              <button class="quick-btn" id="cal-save" type="button">Shrani</button>
+            </div>
+            <div class="quick-actions">
+              <button class="quick-btn" id="cal-clear" type="button" hidden>Odstrani z te naprave</button>
+            </div>
+          </section>
           <p class="panel-note" id="quick-none" hidden>
             Shranjevanje z žetonom ni na voljo, ker ta različica ne pozna repozitorija.
           </p>
