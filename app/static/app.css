@@ -1415,15 +1415,3 @@ html, body {
   .fab { transition: none; }
   .bar-btn, .fchip, .dec, .row-box, .switch-track, .switch-knob { transition: none; }
 }
-
-.cal-debug {
-  margin: 8px 0 0;
-  padding: 8px;
-  border-radius: 8px;
-  background: #11151c;
-  color: #8fa3c4;
-  font: 10.5px/1.4 ui-monospace, monospace;
-  white-space: pre-wrap;
-  word-break: break-all;
-}
-.cal-debug:empty { display: none; }
