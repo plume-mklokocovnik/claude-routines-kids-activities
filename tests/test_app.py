@@ -191,17 +191,18 @@ class ClientContractTests(unittest.TestCase):
         self.assertNotIn('id="quit"', self.markup)
         self.assertNotIn("/api/", self.script)
 
-    def test_the_tab_bar_has_two_lists_and_one_gear_for_info_and_settings(self):
+    def test_the_tab_bar_has_two_lists_a_calendar_and_a_gear_for_info_and_settings(self):
         nav = re.search(r'<nav class="tabs">.*?</nav>', self.markup, re.S)
         self.assertIsNotNone(nav)
-        self.assertEqual(re.findall(r'data-view="(\w+)"', nav.group(0)), ["swipe", "review", "info"])
+        self.assertEqual(re.findall(r'data-view="(\w+)"', nav.group(0)), ["swipe", "review", "calendar", "info"])
         gear = re.search(r'<button[^>]*data-view="info".*?</button>', nav.group(0), re.S)
         self.assertIsNotNone(gear)
         self.assertIn("tab-icon", gear.group(0))
         self.assertIn('aria-label="Info in nastavitve"', gear.group(0))
         self.assertIn("<svg", gear.group(0))
         self.assertNotIn("tab-done", gear.group(0))
-        self.assertIn("el('view-info').hidden = name !== 'info'", self.script)
+        self.assertIn("const VIEWS = ['swipe', 'review', 'info', 'calendar']", self.script)
+        self.assertIn("view-${view}", self.script)
         self.assertIn("grid-template-columns: 1fr 1fr auto", self.styles)
 
     def test_the_charts_are_drawn_from_text_nodes_and_handle_an_empty_list(self):

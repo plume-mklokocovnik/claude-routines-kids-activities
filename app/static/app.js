@@ -111,6 +111,7 @@ function render(options) {
   renderQuick();
   renderStack(options);
   renderList();
+  if (window.CalendarView && st.data) window.CalendarView.render(st.data);
 }
 
 function isoToSi(iso) {
@@ -771,6 +772,7 @@ function toggleAll() {
 function pickSegment(name) {
   if (st.seg !== name) st.selected.clear();
   st.seg = name;
+  if (window.UiState) window.UiState.set('seg', name);
   renderList();
 }
 
@@ -1525,17 +1527,34 @@ function toast(text, bad) {
   toastTimer = setTimeout(() => node.classList.remove('is-on'), bad ? 4500 : 2100);
 }
 
-function setView(name) {
+const VIEWS = ['swipe', 'review', 'info', 'calendar'];
+const SEGMENTS = ['interested', 'maybe', 'rejected', 'undecided'];
+
+function setView(name, remember = true) {
   if (name !== 'review') setSelecting(false);
   st.view = name;
+  if (remember && window.UiState) window.UiState.set('view', name);
   document.body.dataset.view = name;
-  el('view-swipe').hidden = name !== 'swipe';
-  el('view-review').hidden = name !== 'review';
-  el('view-info').hidden = name !== 'info';
+  VIEWS.forEach((view) => {
+    const section = el(`view-${view}`);
+    if (section) section.hidden = view !== name;
+  });
   document.querySelectorAll('.tab').forEach((tab) => {
     tab.classList.toggle('is-on', tab.dataset.view === name);
   });
   renderFab();
+  if (name === 'calendar' && window.CalendarView && st.data) window.CalendarView.render(st.data);
+}
+
+// Reopen the view and review tab the app was left on. Anything unknown, or a
+// calendar view that is not in the page, falls back to the defaults.
+function restoreUiState() {
+  const saved = window.UiState ? window.UiState : { get: (name, fallback) => fallback };
+  const view = saved.get('view', 'swipe');
+  const seg = saved.get('seg', 'interested');
+  if (SEGMENTS.includes(seg)) st.seg = seg;
+  const known = VIEWS.includes(view) && (view !== 'calendar' || el('view-calendar'));
+  setView(known ? view : 'swipe', false);
 }
 
 function wire() {
@@ -1565,6 +1584,12 @@ function wire() {
 
   wireDetails();
   wireConfirm();
+  if (window.CalendarView) {
+    window.CalendarView.init({
+      root: el('view-calendar'),
+      openDetails: (card, opener) => openDetails(card, opener),
+    });
+  }
 
   // Coming back to the app on a later day must not keep showing yesterday's events.
   document.addEventListener('visibilitychange', () => {
@@ -1611,5 +1636,5 @@ try {
 
 wire();
 watchForSnapshot();
-setView('swipe');
+restoreUiState();
 refresh().catch((error) => toast(error.message, true));
