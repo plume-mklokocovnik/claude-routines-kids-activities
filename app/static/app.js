@@ -1036,7 +1036,7 @@ function whenFacts(card) {
   return [`${card.day}, ${card.date_long}`, card.time === '?' ? 'Ura ni znana' : `ob ${card.time}`];
 }
 
-// "V koledar": on Android an intent link opens the phone's own calendar app
+// "Dodaj v koledar": on Android an intent link opens the phone's own calendar app
 // (Samsung Calendar included) with a prefilled new event. Elsewhere the same
 // event downloads as an .ics file. The event runs one hour, or all day when
 // the source gives no time.
